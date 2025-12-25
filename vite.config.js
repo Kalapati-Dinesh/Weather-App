@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/your-repo-name/', // <-- include the trailing slashes!
+  base: '/Weather-App/', // <-- include the trailing slashes!
 })
